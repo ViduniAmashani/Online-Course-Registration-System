@@ -1,0 +1,116 @@
+/* Dashboard Page Styling */
+.dashboard-page {
+  font-family: Arial, sans-serif;
+  background: #f8f9fc;
+  min-height: 100vh;
+  background-color: #d0d9cb;
+}
+
+/* Navbar */
+.dashboard-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  z-index: 1000;
+}
+
+.dashboard-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashboard-logo {
+  height: 40px;
+}
+
+.dashboard-brand-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.dashboard-nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.dashboard-nav-links a:hover {
+  color: #007bff;
+}
+
+.dashboard-logout-btn {
+  background: #7a9e7e;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dashboard-logout-btn:hover {
+  background: #7a9e7e;
+}
+
+/* Content */
+.dashboard-content {
+  padding: 120px 40px 40px; /* push down because of fixed navbar */
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Courses */
+.dashboard-course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.dashboard-course-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.dashboard-course-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-course-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.dashboard-course-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.dashboard-price {
+  font-weight: bold;
+  color: #28a745;
+  font-size: 1rem;
+}
+
+.dashboard-no-courses {
+  text-align: center;
+  font-size: 1rem;
+  color: #666;
+}

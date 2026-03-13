@@ -1,0 +1,109 @@
+/* admindash.css */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.admin-container {
+  display: flex;
+  height: 100vh;
+}
+
+
+
+.sidebar {
+  width: 220px;
+  background-color: #D0D9CB;
+  color:black;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px;
+}
+
+.admin-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.admin-icon {
+  width: 60px;
+  height: 60px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+}
+
+.sidebar nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  padding: 12px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.sidebar nav ul li:hover {
+  background-color: #D0D9CB;;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+  background-color: #fff;
+  overflow-y: auto;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+table th {
+  background-color:  #D0D9CB;;
+  color: black;
+}
+
+.edit, .delete {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.edit {
+  background-color: #007bff;
+  color: white;
+  margin-right: 5px;
+}
+
+.edit:hover {
+  background-color: #0056b3;
+}
+
+.delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete:hover {
+  background-color: #c82333;
+}
